@@ -18,7 +18,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
 | 1 | Git Introduction | My first repository, commits and pushes |  |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/MertEmreGokcek/MertEmreGokcek.github.io/tree/main/labs/lab02-functions-arrays) |
+| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/Bahcesehir-University-26-27/data-structures-and-algorithms-c-lab-8-searching-and-hashing-mertemregokcek) |
 | 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/MertEmreGokcek/MertEmreGokcek.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/MertEmreGokcek/MertEmreGokcek.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/MertEmreGokcek/MertEmreGokcek.github.io/tree/main/labs/lab05-linked-list) |
